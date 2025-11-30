@@ -1,15 +1,10 @@
 public class Activity2{
-   public static void main(String [] args){
-    double regularWage;
-    double regularHours=40;
-    double basePay =25;
-    regularWage = basePay * regularHours;
-   // System.out.println("The Salary is :" +regularWage);
-    double overTime = 10;
-    double overTimePay = 37.5;
-    double overTimeWage = overTime * overTimePay;
-   // System.out.println("And overtime Salary is :" + overTimeWage);
-    double totalSalary = regularWage + overTimeWage;
-    System.out.println("The total salary is :" + totalSalary);
+  public static void main(String [] args){
+   int N=6;
+   int k=50;
+   int division=k/N;
+   System.out.println(" Each student gets:"+ division);
+    int remaining = 50 % 6;
+    System.out.println("Remaing apples are:" + remaining);
 }
 }
